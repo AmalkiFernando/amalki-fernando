@@ -1,0 +1,23 @@
+{
+  "name": "amalki-fernando-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio of Amalki Fernando — AI undergraduate & full-stack developer.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.12",
+    "lucide-react": "^0.544.0",
+    "next": "^15.5.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  }
+}
